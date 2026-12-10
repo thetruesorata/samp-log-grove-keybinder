@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "Erstes Release",
+  "pub_date": "2026-12-10",
+  "platforms": {
+    "windows-i686": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbG9xaWltajMxQUJ4WlBvdWsyQm1sMWQvR1M1dTdsTlBiWTBubDdzWnZIeFJZNDNPQ0trcXFCWHJ2MVp3Vm4wNVlGU1Bvb1VlWStKbXZWUVRrelphc0x1a0tFQVJDaUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0MjUxCWZpbGU6TG9HIEdyb3ZlIEtleWJpbmRlcl8xLjAuMF94ODZfZGUtREUubXNpCktIVUsvUVFKRGl6cnhKQTc5Qm1qMEpsWEs1MkFOM2hJTWpJaFhxaWFQTGdQeHc4aDhKakh1NHRuL0F0eUNtRGtZRlM3a0Q3T0Q5MTNZVXNZWjloSUN3PT0K",
+      "url": "https://github.com/thetruesorata/samp-log-grove-keybinder/releases/download/v1.0.0/LoG.Grove.Keybinder_1.0.0_x86_de-DE.msi"
+    }
+  }
+}
